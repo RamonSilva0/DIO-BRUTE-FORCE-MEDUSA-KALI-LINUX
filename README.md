@@ -81,9 +81,9 @@ medusa -h 192.168.56.101 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 5
 Se a medusa conseguir descobrir a partir das wordlist, é só fazer o login no servidor, com o comando:
 
 ```bash
-smbclient -L //192.168.56.101 -U msfadim
+smbclient -L //192.168.56.101 -U msfadmin
 ```
-![SMB](Imagens/08/Login-SMB.png)
+![SMB](Imagens/08-Login-SMB.png)
 
 
 
